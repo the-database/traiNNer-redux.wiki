@@ -49,7 +49,7 @@
 |atd               |    0.26|  3.7851|    7.98 GB|20,297,857|
 |hat_l             |    0.22|  4.4711|   11.63 GB|40,883,503|
 |hat_m             |    0.22|  4.4717|   11.63 GB|40,883,503|
-|swinir_l          |Unsupported at 3x||||
+|swinir_l          |-|-|-|-|
 
 ### 2x scale
 640x480 3 channel input, 1 warmup + 10 runs averaged
@@ -101,4 +101,4 @@
 |atd               |    0.27|  3.7581|    7.91 GB|19,965,505|
 |hat_l             |    0.23|  4.4379|   11.57 GB|40,551,151|
 |hat_m             |    0.22|  4.4676|   11.57 GB|40,551,151|
-|realcugan         |Unsupported at 1x||||
+|realcugan         |-|-|-|-|
