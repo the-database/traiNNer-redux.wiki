@@ -1,3 +1,4 @@
+## By Scale
 ### 4x scale
 640x480 3 channel input, fp32, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|
@@ -122,6 +123,7 @@
 |drct_xl 1x           |    0.08| 13.1221|    7.14 GB|31,765,675|
 |realcugan 1x         |-       |-       |-       |-         |
 
+## By Architecture
 ### atd
 640x480 3 channel input, fp32, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|
