@@ -1,3 +1,5 @@
+All benchmarks were generated using [benchmark_archs.py](https://github.com/the-database/traiNNer-redux/blob/master/scripts/benchmarking/benchmark_archs.py).
+
 ## By Scale
 ### 4x scale
 640x480 3 channel input, fp32, 1 warmup + 5 runs averaged
