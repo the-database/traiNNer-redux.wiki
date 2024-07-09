@@ -17,12 +17,12 @@ Note that these benchmarks only measure the raw inference step of these architec
 |spanplus_s  4x            |   53.51|  0.0187|    1.09 GB|   687,707|
 |spanplus  4x              |   38.20|  0.0262|    1.41 GB| 2,228,507|
 |realcugan  4x             |   26.44|  0.0378|    1.93 GB| 1,406,812|
-|hit_sir  4x               |    5.20|  0.1924|    1.34 GB|   791,540|
 |esrgan_lite  4x           |    5.06|  0.1976|    1.31 GB| 5,021,155|
 |omnisr  4x                |    4.81|  0.2080|    1.45 GB|   805,376|
-|hit_srf  4x               |    4.06|  0.2465|    1.40 GB|   866,420|
-|hit_sng  4x               |    4.02|  0.2485|    1.40 GB| 1,032,060|
+|hit_sir  4x               |    3.20|  0.3126|    2.02 GB|   791,540|
+|hit_sng  4x               |    2.68|  0.3730|    2.08 GB| 1,032,060|
 |plksr  4x                 |    2.62|  0.3814|    0.51 GB| 5,551,088|
+|hit_srf  4x               |    2.57|  0.3894|    2.08 GB|   866,420|
 |realplksr pixelshuffle  4x|    2.18|  0.4585|    0.52 GB| 7,389,680|
 |realplksr dysample  4x    |    2.12|  0.4720|    1.43 GB| 7,402,243|
 |esrgan  4x                |    1.53|  0.6536|    2.53 GB|16,697,987|
@@ -57,12 +57,12 @@ Note that these benchmarks only measure the raw inference step of these architec
 |span  3x                  |   55.87|  0.0179|    1.19 GB| 2,227,635|
 |spanplus  3x              |   44.50|  0.0225|    0.83 GB| 2,223,075|
 |realcugan  3x             |   16.14|  0.0620|    3.43 GB| 1,286,326|
-|hit_sir  3x               |    5.22|  0.1916|    1.37 GB|   780,179|
 |esrgan_lite  3x           |    5.12|  0.1955|    0.79 GB| 5,011,907|
 |omnisr  3x                |    4.83|  0.2072|    1.40 GB|   793,259|
-|hit_srf  3x               |    4.08|  0.2453|    1.35 GB|   855,059|
-|hit_sng  3x               |    3.91|  0.2558|    1.35 GB| 1,020,699|
+|hit_sir  3x               |    3.21|  0.3110|    2.05 GB|   780,179|
+|hit_sng  3x               |    2.68|  0.3725|    2.03 GB| 1,020,699|
 |plksr  3x                 |    2.63|  0.3806|    0.46 GB| 5,538,971|
+|hit_srf  3x               |    2.57|  0.3885|    2.03 GB|   855,059|
 |realplksr pixelshuffle  3x|    2.20|  0.4548|    0.47 GB| 7,377,563|
 |realplksr dysample  3x    |    2.17|  0.4613|    0.56 GB| 7,380,617|
 |esrgan  3x                |    1.53|  0.6523|    1.46 GB|16,661,059|
@@ -99,11 +99,11 @@ Note that these benchmarks only measure the raw inference step of these architec
 |realcugan  2x             |   34.10|  0.0293|    1.54 GB| 1,284,598|
 |esrgan_lite  2x           |   26.02|  0.0384|    0.35 GB| 5,023,747|
 |esrgan  2x                |    7.69|  0.1301|    0.69 GB|16,703,171|
-|hit_sir  2x               |    5.14|  0.1947|    1.33 GB|   772,064|
 |omnisr  2x                |    4.82|  0.2075|    1.37 GB|   784,604|
-|hit_srf  2x               |    4.08|  0.2453|    1.32 GB|   846,944|
-|hit_sng  2x               |    4.03|  0.2483|    1.32 GB| 1,012,584|
+|hit_sir  2x               |    3.22|  0.3109|    2.01 GB|   772,064|
+|hit_sng  2x               |    2.68|  0.3735|    2.00 GB| 1,012,584|
 |plksr  2x                 |    2.63|  0.3805|    0.43 GB| 5,530,316|
+|hit_srf  2x               |    2.57|  0.3892|    2.00 GB|   846,944|
 |realplksr pixelshuffle  2x|    2.20|  0.4548|    0.43 GB| 7,368,908|
 |realplksr dysample  2x    |    2.18|  0.4592|    0.43 GB| 7,369,747|
 |swinir_s  2x              |    1.08|  0.9291|    1.69 GB|   910,152|
@@ -138,11 +138,11 @@ Note that these benchmarks only measure the raw inference step of these architec
 |spanplus  1x              |   56.65|  0.0177|    0.58 GB| 2,216,867|
 |span  1x                  |   54.91|  0.0182|    1.13 GB| 2,217,243|
 |esrgan  1x                |   31.69|  0.0316|    0.23 GB|16,723,907|
-|hit_sir  1x               |    5.22|  0.1916|    1.30 GB|   767,195|
 |omnisr  1x                |    4.83|  0.2071|    1.35 GB|   779,411|
-|hit_srf  1x               |    4.04|  0.2477|    1.29 GB|   842,075|
-|hit_sng  1x               |    3.99|  0.2509|    1.30 GB| 1,007,715|
+|hit_sir  1x               |    3.21|  0.3113|    1.99 GB|   767,195|
+|hit_sng  1x               |    2.68|  0.3727|    1.98 GB| 1,007,715|
 |plksr  1x                 |    2.62|  0.3814|    0.41 GB| 5,525,123|
+|hit_srf  1x               |    2.57|  0.3888|    1.98 GB|   842,075|
 |realplksr pixelshuffle  1x|    2.17|  0.4605|    0.41 GB| 7,363,715|
 |realplksr conv  1x        |    2.17|  0.4610|    0.41 GB| 7,363,715|
 |realplksr dysample  1x    |    2.15|  0.4644|    0.41 GB| 7,363,757|
@@ -275,31 +275,31 @@ Note that these benchmarks only measure the raw inference step of these architec
 |hat_s  1x                 |    0.49|  2.0504|   10.82 GB| 9,325,759|
 
 ### hit_sir
-640x480 3 channel input, bf16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp32, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|
 |:-|-:|-:|-:|-:|
-|hit_sir  4x               |    5.20|  0.1924|    1.34 GB|   791,540|
-|hit_sir  3x               |    5.22|  0.1916|    1.37 GB|   780,179|
-|hit_sir  2x               |    5.14|  0.1947|    1.33 GB|   772,064|
-|hit_sir  1x               |    5.22|  0.1916|    1.30 GB|   767,195|
+|hit_sir  4x               |    3.20|  0.3126|    2.02 GB|   791,540|
+|hit_sir  3x               |    3.21|  0.3110|    2.05 GB|   780,179|
+|hit_sir  2x               |    3.22|  0.3109|    2.01 GB|   772,064|
+|hit_sir  1x               |    3.21|  0.3113|    1.99 GB|   767,195|
 
 ### hit_sng
-640x480 3 channel input, bf16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp32, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|
 |:-|-:|-:|-:|-:|
-|hit_sng  4x               |    4.02|  0.2485|    1.40 GB| 1,032,060|
-|hit_sng  3x               |    3.91|  0.2558|    1.35 GB| 1,020,699|
-|hit_sng  2x               |    4.03|  0.2483|    1.32 GB| 1,012,584|
-|hit_sng  1x               |    3.99|  0.2509|    1.30 GB| 1,007,715|
+|hit_sng  4x               |    2.68|  0.3730|    2.08 GB| 1,032,060|
+|hit_sng  3x               |    2.68|  0.3725|    2.03 GB| 1,020,699|
+|hit_sng  2x               |    2.68|  0.3735|    2.00 GB| 1,012,584|
+|hit_sng  1x               |    2.68|  0.3727|    1.98 GB| 1,007,715|
 
 ### hit_srf
-640x480 3 channel input, bf16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp32, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|
 |:-|-:|-:|-:|-:|
-|hit_srf  4x               |    4.06|  0.2465|    1.40 GB|   866,420|
-|hit_srf  3x               |    4.08|  0.2453|    1.35 GB|   855,059|
-|hit_srf  2x               |    4.08|  0.2453|    1.32 GB|   846,944|
-|hit_srf  1x               |    4.04|  0.2477|    1.29 GB|   842,075|
+|hit_srf  4x               |    2.57|  0.3894|    2.08 GB|   866,420|
+|hit_srf  3x               |    2.57|  0.3885|    2.03 GB|   855,059|
+|hit_srf  2x               |    2.57|  0.3892|    2.00 GB|   846,944|
+|hit_srf  1x               |    2.57|  0.3888|    1.98 GB|   842,075|
 
 ### omnisr
 640x480 3 channel input, fp32, 1 warmup + 5 runs averaged
