@@ -13,7 +13,7 @@ Make sure you download each of the following, or have them installed on your sys
 - [Python 3.11](https://www.python.org/downloads/)
 - [CUDA](https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=11)
 - [Pytorch 2.0 and TorchVision](https://pytorch.org/get-started/locally/): the defaults should work: Stable, Windows, pip, Python and either CUDA version.
-- [chaiNNer](https://chainner.app/): not a requirement per se, but I consider it basically mandatory for dataset preparation.
+- [chaiNNer](https://chainner.app/): not a requirement per se, but it allows for easy dataset preparation
 
 # Building a Dataset
 
