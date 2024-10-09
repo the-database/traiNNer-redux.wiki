@@ -30,4 +30,4 @@ When training from scratch, the general strategy is to train the model with easy
    - The learning rate is 1e-4 for the generator and discriminator optimizers
    - This stage of training benefits from larger `lq_size` and batch size can be reduced to allow larger `lq_size`
    - This model is trained until it looks good. You can also look at validation metrics, but your eyes should be the final judge
-   -The `*_finetune.yml` templates are set up to train with these settings
+   - The `*_finetune.yml` templates are set up to train with these settings
