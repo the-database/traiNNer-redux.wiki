@@ -2,6 +2,8 @@ All benchmarks were generated using [benchmark_archs.py](https://github.com/the-
 
 Note that these benchmarks only measure the raw inference step of these architectures. In practice, several other factors may contribute to results not matching the benchmarks shown here. For example, when comparing two architectures with the same inference speed but one has double the VRAM usage, the one with less VRAM usage will be faster to upscale with for larger images, because the one with higher VRAM usage would require tiling to avoid running out of VRAM in order to upscale a large image while the one with lower VRAM usage could upscale the entire image at once without tiling.
 
+PSNR and SSIM scores are a rough measure of quality, higher is better. Metrics are calculated using the officially released models optimized on L1 loss. PSNR and SSIM are calculated on the Y channel of the Urban100 validation dataset, one of the standard research validation sets. 
+
 ## By Scale
 
 ### 4x scale
