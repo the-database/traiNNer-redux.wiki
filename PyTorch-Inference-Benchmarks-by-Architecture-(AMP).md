@@ -5,7 +5,7 @@ Note that these benchmarks only measure the raw inference step of these architec
 PSNR and SSIM scores are a rough measure of quality, higher is better. These scores should not be taken as an absolute that one architecture is better than another. Metrics are calculated using the officially released models optimized on L1 loss, and most are trained on the DF2K training dataset. PSNR and SSIM are calculated on the Y channel of the Urban100 validation dataset, one of the standard research validation sets. 
 
 ### 4x scale
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |superultracompact  4x fp16         |  722.54|  0.0014|    0.15 GB|    52,968|-    |-     |
@@ -60,7 +60,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |tscunet  4x                        |-       |-       |-       |-         |-|-|
 
 ### 3x scale
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |superultracompact  3x fp16         |  878.12|  0.0011|    0.10 GB|    48,411|-    |-     |
@@ -115,7 +115,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |tscunet  3x                        |-       |-       |-       |-         |-|-|
 
 ### 2x scale
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |superultracompact  2x fp16         |  886.52|  0.0011|    0.08 GB|    45,156|-    |-     |
@@ -170,7 +170,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |tscunet  2x                        |-       |-       |-       |-         |-|-|
 
 ### 1x scale
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |superultracompact  1x fp16         |  957.69|  0.0010|    0.07 GB|    43,203|-    |-     |
@@ -227,7 +227,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 ## By Architecture
 
 ### artcnn
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |artcnn  4x fp16                    |   20.75|  0.0482|    0.45 GB| 3,864,048|-    |-     |
@@ -236,7 +236,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |artcnn  1x fp16                    |   19.89|  0.0503|    0.37 GB| 3,825,123|-    |-     |
 
 ### atd
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |atd  4x bf16                       |    0.35|  2.8583|    6.42 GB|20,260,929|28.22|0.8414|
@@ -245,7 +245,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |atd  1x bf16                       |    0.35|  2.8267|    6.38 GB|19,965,505|-    |-     |
 
 ### atd_light
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |atd_light  4x bf16                 |    1.26|  0.7959|    3.36 GB|   768,792|26.97|0.8107|
@@ -254,7 +254,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |atd_light  1x bf16                 |    1.27|  0.7896|    3.26 GB|   749,307|-    |-     |
 
 ### compact
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |compact  4x fp16                   |  135.43|  0.0074|    0.25 GB|   621,424|-    |-     |
@@ -263,7 +263,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |compact  1x fp16                   |  144.47|  0.0069|    0.17 GB|   595,459|-    |-     |
 
 ### dat
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |dat  4x bf16                       |    0.29|  3.4787|    3.99 GB|14,802,051|27.87|0.8343|
@@ -272,7 +272,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |dat  1x bf16                       |    0.29|  3.4742|    3.89 GB|14,506,627|-    |-     |
 
 ### dat_2
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |dat_2  4x bf16                     |    0.29|  3.4594|    3.97 GB|11,212,131|27.86|0.8341|
@@ -281,7 +281,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |dat_2  1x bf16                     |    0.29|  3.4491|    3.87 GB|10,916,707|-    |-     |
 
 ### dat_light
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |dat_light  4x bf16                 |    0.65|  1.5497|    2.77 GB|   572,766|26.64|0.8033|
@@ -290,7 +290,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |dat_light  1x bf16                 |    0.65|  1.5291|    2.66 GB|   548,421|-    |-     |
 
 ### dat_s
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |dat_s  4x bf16                     |    0.58|  1.7314|    2.90 GB|11,212,131|27.68|0.8300|
@@ -299,7 +299,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |dat_s  1x bf16                     |    0.59|  1.7056|    2.80 GB|10,916,707|-    |-     |
 
 ### drct
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |drct  4x bf16                      |    0.19|  5.3081|    6.33 GB|14,139,579|28.06|0.8378|
@@ -308,7 +308,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |drct  1x bf16                      |    0.19|  5.2525|    6.23 GB|13,844,155|-    |-     |
 
 ### drct_l
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |drct_l  4x bf16                    |    0.09| 10.5585|    6.47 GB|27,580,719|28.70|0.8508|
@@ -317,7 +317,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |drct_l  1x bf16                    |    0.10| 10.5105|    6.37 GB|27,285,295|-    |-     |
 
 ### drct_xl
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |drct_xl  4x bf16                   |    0.08| 12.2981|    6.52 GB|32,061,099|-    |-     |
@@ -326,7 +326,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |drct_xl  1x bf16                   |    0.08| 12.2221|    6.41 GB|31,765,675|-    |-     |
 
 ### eimn_a
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |eimn_a  4x fp16                    |    8.30|  0.1204|    0.92 GB|   880,870|26.68|0.8027|
@@ -335,7 +335,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |eimn_a  1x fp16                    |    8.37|  0.1194|    0.86 GB|   854,905|-    |-     |
 
 ### eimn_l
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |eimn_l  4x fp16                    |    7.27|  0.1375|    0.92 GB| 1,002,496|26.88|0.8084|
@@ -344,7 +344,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |eimn_l  1x fp16                    |    7.32|  0.1365|    0.87 GB|   976,531|-    |-     |
 
 ### esrgan
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |esrgan  4x fp16                    |    3.22|  0.3109|    3.68 GB|16,697,987|27.03|0.8153|
@@ -353,7 +353,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |esrgan  1x fp16                    |   41.32|  0.0242|    0.34 GB|16,723,907|-    |-     |
 
 ### esrgan_lite
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |esrgan_lite  4x fp16               |    8.49|  0.1177|    1.29 GB| 5,021,155|-    |-     |
@@ -362,7 +362,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |esrgan_lite  1x fp16               |   92.59|  0.0108|    0.16 GB| 5,034,115|-    |-     |
 
 ### hat_l
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |hat_l  4x bf16                     |    0.29|  3.4919|   10.46 GB|40,846,575|28.60|0.8498|
@@ -371,7 +371,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |hat_l  1x bf16                     |    0.29|  3.4432|   10.36 GB|40,551,151|-    |-     |
 
 ### hat_m
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |hat_m  4x bf16                     |    0.55|  1.8312|   10.35 GB|20,772,507|27.97|0.8368|
@@ -380,7 +380,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |hat_m  1x bf16                     |    0.56|  1.7953|   10.25 GB|20,477,083|-    |-     |
 
 ### hat_s
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |hat_s  4x bf16                     |    0.63|  1.5967|    9.91 GB| 9,621,183|27.87|0.8346|
@@ -389,7 +389,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |hat_s  1x bf16                     |    0.64|  1.5625|    9.80 GB| 9,325,759|-    |-     |
 
 ### hit_sir
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |hit_sir  4x bf16                   |    5.25|  0.1904|    1.37 GB|   791,540|26.71|0.8045|
@@ -398,7 +398,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |hit_sir  1x bf16                   |    5.30|  0.1887|    1.29 GB|   767,195|-    |-     |
 
 ### hit_sng
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |hit_sng  4x bf16                   |    4.07|  0.2455|    1.40 GB| 1,032,060|26.75|0.8053|
@@ -407,7 +407,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |hit_sng  1x bf16                   |    4.13|  0.2420|    1.30 GB| 1,007,715|-    |-     |
 
 ### hit_srf
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |hit_srf  4x bf16                   |    4.21|  0.2376|    1.40 GB|   866,420|26.80|0.8069|
@@ -416,7 +416,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |hit_srf  1x bf16                   |    4.25|  0.2351|    1.29 GB|   842,075|-    |-     |
 
 ### lmlt_base
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |lmlt_base  4x fp16                 |   15.15|  0.0660|    0.69 GB|   671,808|26.44|0.7949|
@@ -425,7 +425,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |lmlt_base  1x fp16                 |   15.24|  0.0656|    0.61 GB|   647,463|-    |-     |
 
 ### lmlt_large
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |lmlt_large  4x fp16                |   10.31|  0.0970|    0.90 GB| 1,295,328|26.63|0.8001|
@@ -434,7 +434,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |lmlt_large  1x fp16                |   10.42|  0.0960|    0.85 GB| 1,261,263|-    |-     |
 
 ### lmlt_tiny
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |lmlt_tiny  4x fp16                 |   28.90|  0.0346|    0.40 GB|   251,040|26.08|0.7838|
@@ -443,7 +443,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |lmlt_tiny  1x fp16                 |   29.07|  0.0344|    0.35 GB|   236,415|-    |-     |
 
 ### mosr
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |mosr  4x fp16                      |    9.24|  0.1082|    0.53 GB| 4,287,600|-    |-     |
@@ -452,7 +452,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |mosr  1x fp16                      |    9.32|  0.1073|    0.48 GB| 4,261,635|-    |-     |
 
 ### mosr_t
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |mosr_t  4x fp16                    |   53.76|  0.0186|    0.40 GB|   609,888|-    |-     |
@@ -461,7 +461,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |mosr_t  1x fp16                    |   53.77|  0.0186|    0.35 GB|   590,403|-    |-     |
 
 ### omnisr
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |omnisr  4x fp16                    |    7.76|  0.1289|    1.24 GB|   805,376|26.95|0.8105|
@@ -470,7 +470,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |omnisr  1x fp16                    |    7.83|  0.1278|    1.16 GB|   779,411|-    |-     |
 
 ### plksr
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |plksr  4x fp16                     |   11.93|  0.0838|    0.39 GB| 7,386,096|26.85|0.8097|
@@ -479,7 +479,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |plksr  1x fp16                     |   12.10|  0.0826|    0.32 GB| 7,360,131|-    |-     |
 
 ### plksr_tiny
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |plksr_tiny  4x fp16                |   36.74|  0.0272|    0.39 GB| 2,370,544|26.34|0.7942|
@@ -488,7 +488,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |plksr_tiny  1x fp16                |   37.55|  0.0266|    0.29 GB| 2,344,579|-    |-     |
 
 ### realcugan
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |realcugan  4x fp16                 |   43.96|  0.0228|    1.30 GB| 1,406,812|-    |-     |
@@ -497,7 +497,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |realcugan  1x                      |-       |-       |-       |-         |-|-|
 
 ### realplksr dysample false
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |realplksr dysample false 4x fp16   |    7.84|  0.1276|    1.80 GB| 7,402,243|-    |-     |
@@ -506,7 +506,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |realplksr dysample false 1x fp16   |    8.29|  0.1206|    0.39 GB| 7,363,757|-    |-     |
 
 ### realplksr dysample true
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |realplksr dysample true 4x fp16    |    7.84|  0.1276|    1.83 GB| 7,402,243|-    |-     |
@@ -515,7 +515,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |realplksr dysample true 1x fp16    |    8.45|  0.1184|    0.39 GB| 7,363,757|-    |-     |
 
 ### realplksr pixelshuffle false
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |realplksr pixelshuffle false 4x fp16|    8.42|  0.1188|    0.47 GB| 7,389,680|-    |-     |
@@ -524,7 +524,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |realplksr pixelshuffle false 1x fp16|    8.49|  0.1177|    0.39 GB| 7,363,715|-    |-     |
 
 ### realplksr pixelshuffle true
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |realplksr pixelshuffle true 4x fp16|    8.41|  0.1189|    0.47 GB| 7,389,680|-    |-     |
@@ -533,7 +533,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |realplksr pixelshuffle true 1x fp16|    8.50|  0.1176|    0.39 GB| 7,363,715|-    |-     |
 
 ### rgt
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |rgt  4x                            |-       |-       |-       |-         |-|-|
@@ -542,7 +542,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |rgt  1x                            |-       |-       |-       |-         |-|-|
 
 ### rgt_s
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |rgt_s  4x                          |-       |-       |-       |-         |-|-|
@@ -551,7 +551,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |rgt_s  1x                          |-       |-       |-       |-         |-|-|
 
 ### scunet_aaf6aa
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |scunet_aaf6aa  4x fp16             |    8.52|  0.1173|    4.98 GB|15,207,468|-    |-     |
@@ -560,7 +560,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |scunet_aaf6aa  1x fp16             |   27.54|  0.0363|    0.80 GB| 9,699,756|-    |-     |
 
 ### span
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |span  4x fp16                      |   96.30|  0.0104|    0.63 GB| 2,236,728|26.18|0.7879|
@@ -569,7 +569,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |span  1x fp16                      |   86.63|  0.0115|    0.58 GB| 2,217,243|-    |-     |
 
 ### spanplus
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |spanplus  4x fp16                  |   55.67|  0.0180|    1.75 GB| 2,228,507|-    |-     |
@@ -578,7 +578,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |spanplus  1x fp16                  |   95.62|  0.0105|    0.30 GB| 2,216,867|-    |-     |
 
 ### spanplus_s
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |spanplus_s  4x fp16                |   77.75|  0.0129|    1.29 GB|   687,707|-    |-     |
@@ -587,7 +587,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |spanplus_s  1x fp16                |  144.01|  0.0069|    0.20 GB|   679,907|-    |-     |
 
 ### spanplus_st
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |spanplus_st  4x fp16               |  103.56|  0.0097|    0.35 GB| 2,236,728|-    |-     |
@@ -596,7 +596,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |spanplus_st  1x fp16               |  104.89|  0.0095|    0.30 GB| 2,217,243|-    |-     |
 
 ### spanplus_sts
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |spanplus_sts  4x fp16              |  150.85|  0.0066|    0.25 GB|   693,160|-    |-     |
@@ -605,7 +605,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |spanplus_sts  1x fp16              |  176.28|  0.0057|    0.20 GB|   680,155|-    |-     |
 
 ### srformer
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |srformer  4x bf16                  |    0.29|  3.4342|    3.68 GB|10,543,503|27.68|0.8311|
@@ -614,7 +614,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |srformer  1x bf16                  |    0.29|  3.4198|    3.60 GB|10,248,079|-    |-     |
 
 ### srformer_light
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |srformer_light  4x bf16            |    1.02|  0.9814|    1.52 GB|   872,748|26.67|0.8032|
@@ -623,7 +623,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |srformer_light  1x bf16            |    1.09|  0.9200|    1.42 GB|   848,403|-    |-     |
 
 ### superultracompact
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |superultracompact  4x fp16         |  722.54|  0.0014|    0.15 GB|    52,968|-    |-     |
@@ -632,7 +632,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |superultracompact  1x fp16         |  957.69|  0.0010|    0.07 GB|    43,203|-    |-     |
 
 ### swinir_l
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |swinir_l  4x bf16                  |    0.46|  2.1921|    3.94 GB|28,013,059|-    |-     |
@@ -641,7 +641,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |swinir_l  1x bf16                  |    0.48|  2.0757|    3.52 GB|27,976,131|-    |-     |
 
 ### swinir_m
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |swinir_m  4x bf16                  |    0.68|  1.4668|    2.70 GB|11,900,199|27.45|0.8254|
@@ -650,7 +650,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |swinir_m  1x bf16                  |    0.73|  1.3770|    2.60 GB|11,604,775|-    |-     |
 
 ### swinir_s
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |swinir_s  4x bf16                  |    1.09|  0.9158|    1.61 GB|   929,628|26.47|0.7980|
@@ -659,7 +659,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |swinir_s  1x bf16                  |    1.05|  0.9500|    1.50 GB|   905,283|-    |-     |
 
 ### tscunet
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |tscunet  4x                        |-       |-       |-       |-         |-|-|
@@ -668,7 +668,7 @@ PSNR and SSIM scores are a rough measure of quality, higher is better. These sco
 |tscunet  1x                        |-       |-       |-       |-         |-|-|
 
 ### ultracompact
-(1, 3, 480, 640) input, fp16, 1 warmup + 5 runs averaged
+640x480 3 channel input, fp16, 1 warmup + 5 runs averaged
 |Name|FPS|sec/img|VRAM|Params|PSNR|SSIM|
 |:-|-:|-:|-:|-:|-:|-:|
 |ultracompact  4x fp16              |  246.79|  0.0041|    0.22 GB|   325,488|-    |-     |
