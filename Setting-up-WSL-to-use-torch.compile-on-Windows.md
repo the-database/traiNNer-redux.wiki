@@ -2,7 +2,7 @@
 This page documents how to set up WSL in order to run `torch.compile` on Windows. `torch.compile` relies on `triton` which only supports Linux, so WSL (Windows Linux Subsystem) is used to get full support of `torch.compile`. Why use `torch.compile`?
 > `torch.compile` is the latest method to speed up your PyTorch code! `torch.compile` makes PyTorch code run faster by JIT-compiling PyTorch code into optimized kernels, all while requiring minimal code changes.
 
-In short, `torch.compile` speeds up training. Note that the first iteration of training will be slow as the model will be compiled, but subsequent iterations should be faster compared to not using `torch.compile`. The amount of time to compile the model in the first iteration, as well as the total amount of speedup after compiling, both depend on the specific architecture. 
+In short, `torch.compile` speeds up training. Note that the first iteration of training will be slow as the model will be compiled, but subsequent iterations should be faster compared to not using `torch.compile`. The amount of time to compile the model in the first iteration, as well as the total amount of speedup after compiling, both depend on the specific architecture. Heavy transformer architectures can take several minutes to compile. 
 
 # Instructions
 
