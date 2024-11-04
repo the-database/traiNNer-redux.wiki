@@ -13,6 +13,11 @@ In short, `torch.compile` speeds up training. Note that the first iteration of t
    sudo apt update
    sudo apt install python3.12-full -y
    ```
+3. Install build essential:
+   ```
+   sudo apt-get update
+   sudo apt-get install build-essential
+   ```
 3. Install Python 3 development headers: 
    ```
    sudo apt-get install python3.12-dev 
