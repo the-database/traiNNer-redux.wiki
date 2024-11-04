@@ -15,7 +15,7 @@ In short, `torch.compile` speeds up training.
    ```
 3. Install Python 3 development headers: 
    ```
-   sudo apt-get install python3.7-dev 
+   sudo apt-get install python3.12-dev 
    ```
 4. Clone `traiNNer-redux`, and install its dependencies:
    ```
