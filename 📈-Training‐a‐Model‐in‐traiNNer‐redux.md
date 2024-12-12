@@ -33,7 +33,7 @@ If you want additional information, you can take a quick look at Sirosky's datas
 
 ### Image Selection
 
-An often overlooked step to dataset construction is selecting a good variety of images that contain useful information for the model to learn. Images that are very simple, such as a picture of a featureless white wall, probably won't do much for your model (unless you're training a model on featureless white walls). Curated datasets such as [Nomos](https://github.com/muslll/neosr?tab=readme-ov-file#-datasets) will filter out low-information images, but otherwise, you'll have to do it yourself.
+An often overlooked step to dataset construction is selecting a good variety of images that contain useful information for the model to learn. Images that are very simple, such as a picture of a featureless white wall, probably won't do much for your model (unless you're training a model on featureless white walls). Curated datasets such as [these](https://github.com/the-database/traiNNer-redux/wiki/Recommended-Datasets) will filter out low-information images, but otherwise, you'll have to do it yourself.
 
 ### Paired Image Datasets
 
