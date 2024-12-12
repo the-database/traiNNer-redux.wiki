@@ -15,7 +15,43 @@ Make sure you download each of the following, or have them installed on your sys
 - [Pytorch 2.0 and TorchVision](https://pytorch.org/get-started/locally/): the defaults should work: Stable, Windows, pip, Python and either CUDA version.
 - [chaiNNer](https://chainner.app/): not a requirement per se, but it allows for easy dataset preparation
 
-# Building a Dataset
+# Datasets
+## Pre-made Datasets
+
+- **Kim2091's 8k Dataset V2**
+  - Category: Games
+  - Size: 33.5 GB
+  - Images: 672 high-quality frames
+  - Games: Dying Light 2, Dead Space 2023, RE4 Remake, and more
+  - [Download Link](https://drive.google.com/drive/folders/1z6-UFJPciU5ysTaRXUPTfC9QrqW517G6)
+
+- **RealisticRescaleV2**
+  - Category: Realistic
+  - Size: 6.5 GB
+  - Images: 1,194 HR Frames
+  - Sources: DIV2K, Flick2R, AmbientCG, Poly Haven
+  - [Download Link](https://drive.google.com/file/d/1qWlwXOdM6iPnwX9V6zrksM14FhIGa7hU)
+
+- **Nature Dataset**
+  - Category: Realistic
+  - Versions: Small (3,000 images), Medium (7,000 images)
+  - Image Size: 512x512px
+  - [Download Link](https://github.com/Phhofm/models/releases/tag/nature_dataset)
+
+- **FaceUp Dataset**
+  - Category: Faces
+  - Size: 4-5 GB
+  - Images: 10,000 (512x512px)
+  - Purpose: Face upscaling
+  - [Download Link](https://drive.google.com/file/d/1WFY0siR_ERVSnE2p7ouiCfV3wQizpAKr)
+
+- **ModernAnimation1080 v3**
+  - Category: Anime
+  - Size: 3.68 GB
+  - Images: 2,500 animated frames
+  - [Download Link](https://huggingface.co/datasets/Zarxrax/ModernAnimation1080_v3)
+
+## Building your own Dataset
 
 The dataset is in my opinion *the* single most important component that goes into your model. It determines all of what your model will do, from removing compression to sharpening lines. Dataset building is very time-consuming and requires skill (which you will learn), but it is also incredibly rewarding when you create a dataset that works.
 
@@ -27,11 +63,11 @@ If you're not too interested in building a dataset, you can also use pre-built d
 
 If you want additional information, you can take a quick look at Sirosky's dataset guide: https://github.com/Sirosky/Upscale-Hub/wiki/%F0%9F%93%9A-Model-Training-Principles
 
-## Image Selection
+### Image Selection
 
 An often overlooked step to dataset construction is selecting a good variety of images that contain useful information for the model to learn. Images that are very simple, such as a picture of a featureless white wall, probably won't do much for your model (unless you're training a model on featureless white walls). Curated datasets such as [Nomos](https://github.com/muslll/neosr?tab=readme-ov-file#-datasets) will filter out low-information images, but otherwise, you'll have to do it yourself.
 
-## Paired Image Datasets
+### Paired Image Datasets
 
 Paired Image Datasets are what this guide will be focused on. Paired Image Datasets consist of a high resolution image \[HR\] and a low resolution image \[LR\]. Before you begin training, you should build your own paired image dataset (more on this shortly). Paired datasets also have the following additional requirements and consideration:
 
@@ -42,7 +78,7 @@ Paired Image Datasets are what this guide will be focused on. Paired Image Datas
 
 Paired Image Datasets can be built in three different ways. Note that these methods aren't mutually exclusive-- in many scenarios, you'll want to use a combination of the three.
 
-### Real Image Pairs
+#### Real Image Pairs
 
 Real image pairs are typically composed of a LR from an old source, such as VHS or DVD, and a HR from a new source, such as Bluray or a WEB release. Real image pairs have the advantage of being the most realistic representation of the differences between a low resolution source and a modern release. Models created on purely real image pairs can look more "natural" without the oversmoothing of details and artificial sharpness which may be present in models trained on poorly prepared synthetic datasets (more on this later). It should be noted that a potential downside of using _only_ real image pairs without enough source variety can lead to the model "overfitting" for to the dataset. It's important to introduce variety if you want your model to generalize well across different sources-- whether through synthetic image pairs (as discussed later) or having a good variety.
 
@@ -68,7 +104,7 @@ _Confirming that a LR and HR image pair are perfectly aligned in [Simple Image C
 
 So yes, real image pairs can be a real pain to collect. But they often pay massive dividends being "natural" representations of the differences between a low-res and a high-res source. But if this section seemed unpalatable, fortunately, there are two other methods of creating paired datasets which would likely be much easier.
 
-### Synthetic HRs
+#### Synthetic HRs
 
 This process involves taking the LRs, and generating 2x or 4x versions of them as the HRs. Thus, you would be using "artificial" or "synthetic" HRs. Synthetic HRs are typically generated by using existing upscaling models (through chaiNNer's image iterator). Sure, you could do it manually, but at that point, it would take so much time that you might as well just make a real image pair dataset. While this approach can sound very simple, synthetic HRs have the downside of carrying over the faults of the model used to upscale the LR.
 
@@ -80,7 +116,7 @@ https://github.com/Sirosky/Upscale-Hub/assets/2752448/4dc2b599-45a4-4fd5-960d-74
 
 _An example of a synthetic HR-- remember, don't overdo the alterations made to the image._
 
-### Synthetic LRs
+#### Synthetic LRs
 
 This is the opposite of synthetic HRs-- you generate LRs from existing HRs. This is typically done by downscaling by 50% or 25% (depending on the scale of your model), then applying degradations. Fortunately, degradations can be easily applied through something such as my [dataset destroyer](https://github.com/Kim2091/helpful-scripts/tree/main/Dataset%20Destroyer) or umzi's [wtp dataset destroyer](https://github.com/umzi2/wtp_dataset_destroyer/tree/master) (a bit more complicated, but more features). Some degradations can be applied through chaiNNer as well. Power users will often also leverage AviSynth or VapourSynth to assist with degradations. Typically, you'll want to ensure your synthetic HRs have at least blur and some form of compression applied. That way, the model trained will learn to deblur (sharpen basically) and fix compression artifacting.
 
@@ -90,23 +126,23 @@ https://github.com/Sirosky/Upscale-Hub/assets/2752448/345279bf-b988-4fd1-aea9-ef
 
 _An example of a synthetic LR with blur and JPEG degradations._
 
-### Concluding Thoughts on Paired Image Datasets
+#### Concluding Thoughts on Paired Image Datasets
 
 As mentioned earlier, you might often want to mix and match a combination of the three methods discussed above. If a source has a HD release, and you think it looks great, consider generating synthetic LRs for use in the dataset. On the other hand, a show might have never gotten a HD release, but you want to upscale it. You could generate synthetic HRs out of it. Then, there might be a similar show from that same era that also got a Bluray release. You might create a set of real image pairs using the original and the Bluray release. The possibilities are endless!
 
-## OTF
+### OTF
 
 I'll only discuss OTF briefly, as I don't use OTF much myself. Unlike image pairs, OTF datasets do not have pairs. They're a collection of images (HRs) which get degraded in realtime (typically through the original Real-ESRGAN degradation pipeline) while training. This extends the training time, but can produce good results. That being said, OTF is really only suited for models focusing on real-life sources. If you're training an anime or a cartoon model, stick with image pairs. Anime and cartoons have their own specific considerations which OTF does not address.
 
 Many models utilizing OTF do so excessively. If not carefully tuned, OTF generates overly strong degradations which models often can't handle properly without massive detail loss. @phhofm has a great writeup on OTF [here](https://github.com/Phhofm/models?tab=readme-ov-file#real-esrgan-pipeline-otf-settings), including recommended settings. I highly recommend checking it out if you choose to pursue the OTF route.
 
-## Validation Dataset \[Recommended\]
+### Validation Dataset \[Recommended\]
 
 A validation dataset is not required, but it may be of interest to you. It allows for easy "validation" of your model's progress. A validation dataset is essentially a dataset consisting of either single images or image pairs (I'd recommend no more than 8-10 images or pairs). At preset points during training, the training software will generate images using the model's current checkpoint. If using image pairs and you turn on the relevant settings in the config, it will also compare them to the HRs from the validation dataset using PSNR, DISTS and/or and SSIM. Image pair validation datasets essentially represent the ideal of what your model should achieve, and the images generated during the validation process help you determine how close you are to that ideal.
 
 As for what to include, for starters, you can include just images from your dataset if you have truly nothing else. But ideally, you'll want the validation dataset to be truly representative of the sources the model is intended for. Going one step further, you can even have individual images/pairs in your validation dataset represent the model's ability in different areas. For example, you can have one image or pair with large numbers of high frequency details serve to judge your model's detail retention ability. Or you could have a heavily degraded image or pair serve to judge your model's anti-compression abilities.
 
-### PSNR, DISTS and/or and SSIM
+#### PSNR, DISTS and/or and SSIM
 
 For PSNR and SSIM, you want the values as high as possible. For DISTS, you want the value as low as possible. Frankly however, all three metrics should only be used _very_ loosely as guidance on how the model is progressing. Oftentimes, after visually comparing the output, you may find that checkpoints with worst validation values actually look better than checkpoints with superior validation values. I find that validation metrics are most useful for flagging when the model is generating horrible artifacts.
 
@@ -118,7 +154,7 @@ There are a few other considerations to dataset creation. First off, dataset siz
 
 On the topic of quality, one metric of quality is the source diversity in many cases. You'll often want a variety of sources within your dataset, to make sure that your model has a diverse set of information to learn from. If you're using a cartoon episode for example, pull frames from multiple episodes rather than a single one. Spread them out, and your model will adapt itself to the other parts of the show you plan on upscaling.
 
-### Image Tiling
+#### Image Tiling
 
 To maximize efficiency and to maximize the useful information in your dataset, you should consider tiling your images. Tiling breaks down large images into smaller, more manageable pieces which offers several benefits:
 
@@ -284,3 +320,4 @@ Feel free to reach out if you need help:
 -------
 * Credits to zarxrax, who wrote the incredibly helpful guide [Training a Compact model in Real-ESRGAN](https://docs.google.com/document/d/1aVrdBuO5ntpaWVvb1peOEZrcZ589VzDbNtLYUHkrPMQ/edit?usp=sharing)
 * Thanks to Sirosky, for allowing me to adapt his [neosr training guide](<https://github.com/Sirosky/Upscale-Hub/wiki/%F0%9F%93%88-Training-a-Model-in-NeoSR>)
+
