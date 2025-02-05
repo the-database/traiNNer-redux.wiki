@@ -2,7 +2,7 @@
 
 This guide will assume that you have an Nvidia GPU (mandatory, and preferably 8GB+ VRAM) and that you're on Windows 10 or 11.
 
-We will be using [traiNNer-redux](https://github.com/the-database/traiNNer-redux), which is the best option for training super-resolution models in 2024. Previously, this was [neosr](https://github.com/muslll/neosr), but it now has notable stability issues as reported by multiple users.
+We will be using [traiNNer-redux](https://github.com/the-database/traiNNer-redux), which is one of the best options for training super-resolution models in 2025. An alternative is [neosr](https://github.com/muslll/neosr), but it may have some stability issues.
 
 Just as a further note, this guide was written from the perspective of Kim2091.
 
